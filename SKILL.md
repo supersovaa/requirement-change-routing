@@ -7,6 +7,17 @@ description: Use during work governed by requirements or design, including plann
 
 In this single-user AI-agent workflow, use the existing decisions and canon when a requirement, constraint, or guarantee comes into question during any kind of work. Route a remaining user decision through its owning clarification workflow.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 要件 | 要件・制約を追加・変更する |
+| 設計 | 設計に関わる要件変更を扱う |
+| 計画 | 計画に関わる要件変更を扱う |
+| 実装 | 実装に関わる要件変更を扱う |
+| テスト・検証 | 検証に関わる要件変更を扱う |
+| レビュー | レビューで要件変更を扱う |
+
 ## During existing work
 
 Use the user's effective decisions and the relevant requirements/design canon already available to the owning work. Focus on the affected requirements; reuse existing source checks.
